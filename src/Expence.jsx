@@ -4,7 +4,7 @@ function Expence(){
     const [id,setId]=useState();
     const [title,setTitle]=useState();
     const [url,setUrl]=useState();
-    // const [exp,setExp]=useState(0);
+    const [exp,setExp]=useState(0);
     // const [status,setStatus]=useState("");
     
     useEffect(()=>{
